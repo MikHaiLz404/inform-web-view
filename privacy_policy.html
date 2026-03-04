@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AI Bot Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --bg-main: #F4F5F0;
+      --bg-card: #FFFFFF;
+      --text-primary: #333333;
+      --text-secondary: #777777;
+      --mint-green: #A7D7C5;
+      --mint-light: #C8E6C9;
+      --peach: #FFD1BA;
+      --baby-blue: #BDE0FE;
+      --lavender: #E2C6FF;
+      --trend-up: #ED7D63;
+      --trend-down: #4EA385;
+      --border-radius: 16px;
+      --shadow-soft: 0 4px 12px rgba(0,0,0,0.03);
+      --hover-shadow: 0 8px 16px rgba(0,0,0,0.06);
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      min-height: 100vh;
+      padding: 12px;
+      line-height: 1.4;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--bg-card);
+      padding: 10px 16px;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 16px;
+    }
+    .logo-area { display: flex; flex-direction: column; }
+    .title-wrap { display: flex; align-items: center; gap: 8px; }
+    .logo-emoji { font-size: 1.5rem; }
+    header h1 { font-size: 1.25rem; font-weight: 700; }
+    .tagline { font-size: 0.85rem; color: var(--text-secondary); font-style: italic; margin-top: 2px; }
+    .header-info { color: var(--text-secondary); font-size: 0.85rem; display: flex; flex-direction: column; align-items: flex-end; }
+    .auto-refresh { color: var(--lavender); filter: brightness(0.7); font-size: 0.75rem; font-weight: 600; }
+    main { max-width: 780px; margin: 0 auto; }
+
+    /* Doc hero — lavender accent for Privacy */
+    .doc-hero {
+      background: var(--bg-card);
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-soft);
+      padding: 32px 28px 24px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .doc-hero-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+    .doc-hero h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+    .doc-hero-meta {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      display: flex;
+      gap: 16px;
+      margin-top: 4px;
+      flex-wrap: wrap;
+    }
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background-color: #ede9f8;
+      color: #5c4a8a;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+    .section-block {
+      background: var(--bg-card);
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-soft);
+      padding: 20px 22px;
+      margin-bottom: 12px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .section-block:hover {
+      transform: translateY(-1px);
+      box-shadow: var(--hover-shadow);
+    }
+    .section-num {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #b89fd4;
+      margin-bottom: 4px;
+    }
+    .section-block h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text-primary);
+    }
+    .section-block p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      margin-bottom: 10px;
+    }
+    .section-block p:last-child { margin-bottom: 0; }
+    .doc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin: 8px 0;
+    }
+    .doc-list li {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.55;
+    }
+    .doc-list li::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      min-width: 7px;
+      border-radius: 50%;
+      background-color: var(--lavender);
+      margin-top: 6px;
+    }
+    .note-box {
+      background: #f9f8ff;
+      border-left: 3px solid var(--lavender);
+      border-radius: 0 10px 10px 0;
+      padding: 10px 14px;
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+      font-style: italic;
+      margin-top: 10px;
+    }
+    .provider-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin: 8px 0;
+    }
+    .provider-list li {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.55;
+    }
+    .provider-list li::before {
+      content: '🔗';
+      font-size: 0.75rem;
+      margin-top: 2px;
+    }
+    .provider-list a {
+      color: #7c5cbf;
+      text-decoration: none;
+    }
+    .provider-list a:hover { text-decoration: underline; }
+    .rights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .right-card {
+      background: #f9f8ff;
+      border-radius: 10px;
+      padding: 12px 14px;
+      border: 1px solid #ede9f8;
+    }
+    .right-card-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #5c4a8a;
+      margin-bottom: 4px;
+    }
+    .right-card-desc {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+    .footer-note {
+      background: var(--bg-card);
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-soft);
+      padding: 18px 22px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      font-style: italic;
+      line-height: 1.6;
+      margin-top: 4px;
+    }
+    .footer-brand {
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: #b89fd4;
+      font-weight: 600;
+      font-style: normal;
+    }
+    .status-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background-color: var(--lavender);
+      box-shadow: 0 0 4px rgba(226,198,255,0.8);
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo-area">
+      <div class="title-wrap">
+        <span class="logo-emoji">🤖</span>
+        <h1>AI Bot Agent</h1>
+      </div>
+      <span class="tagline">Powered by OpenClaw Gateway</span>
+    </div>
+    <div class="header-info">
+      <span>For use within Discord servers</span>
+      <span class="auto-refresh">🔒 Privacy Policy</span>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <div class="doc-hero">
+      <span class="doc-hero-label">Legal Document</span>
+      <h1>Privacy Policy</h1>
+      <div class="doc-hero-meta">
+        <span>📅 Effective Date: March 4, 2026</span>
+        <span>🌐 Discord Server Usage</span>
+        <span><span class="status-dot"></span> &nbsp;<span class="pill-badge">Active</span></span>
+      </div>
+    </div>
+
+    <!-- Sections -->
+    <div class="section-block">
+      <div class="section-num">Section 1</div>
+      <h3>Overview</h3>
+      <p>This Privacy Policy describes how the Bot collects, uses, stores, and protects information from Users who interact with it. The Operator is committed to data sovereignty and personal-by-default privacy practices.</p>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 2</div>
+      <h3>Information Collected</h3>
+      <p>When you interact with the Bot, the following data may be collected and processed:</p>
+      <ul class="doc-list">
+        <li>Discord User ID — used to identify and route messages to the correct session</li>
+        <li>Discord Server ID and Channel ID — used to determine conversation context and enforce group policies</li>
+        <li>Message content — the text of messages you send to the Bot, processed to generate a response</li>
+        <li>Timestamps — recorded for session memory and conversation history management</li>
+        <li>Media files — images, audio, or documents you share may be temporarily processed for the purpose of generating a response</li>
+      </ul>
+      <div class="note-box">ℹ️ The Bot does NOT collect passwords, payment information, real names, email addresses, or any data beyond what is listed above.</div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 3</div>
+      <h3>How Data Is Used</h3>
+      <p>Collected data is used exclusively for the following purposes:</p>
+      <ul class="doc-list">
+        <li>Generating relevant, context-aware AI responses</li>
+        <li>Maintaining session memory within an active conversation</li>
+        <li>Enforcing security allowlists and group chat governance rules</li>
+        <li>Logging conversation history in the Operator's self-hosted database for service continuity</li>
+        <li>Diagnostic purposes (e.g., identifying errors or delivery failures)</li>
+      </ul>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 4</div>
+      <h3>Data Storage &amp; Retention</h3>
+      <p>All data is stored locally on the Operator's self-hosted infrastructure. The Bot uses an SQLite-based database for session persistence. The following retention principles apply:</p>
+      <ul class="doc-list">
+        <li>Active session data is retained for the duration of the conversation context window</li>
+        <li>Conversation logs may be retained for a period defined by the Operator (default: 30 days) for debugging and memory recall purposes</li>
+        <li>Users may request deletion of their conversation data by contacting the Operator directly</li>
+      </ul>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 5</div>
+      <h3>Data Sharing with Third Parties</h3>
+      <p>To generate AI responses, message content is transmitted to one or more third-party AI model providers. By using the Bot, you acknowledge and consent to this transmission. Current providers may include:</p>
+      <ul class="provider-list">
+        <li>Anthropic (Claude models) — <a href="https://www.anthropic.com/privacy" target="_blank">Privacy Policy</a></li>
+        <li>OpenAI (GPT models) — <a href="https://openai.com/privacy" target="_blank">Privacy Policy</a></li>
+        <li>Google (Gemini models) — <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></li>
+      </ul>
+      <p>The Operator does not sell, rent, or trade your data to any third party for marketing or commercial purposes.</p>
+      <div class="note-box">ℹ️ Each AI provider handles your data under their own privacy policies. The Operator recommends reviewing these policies if you have concerns.</div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 6</div>
+      <h3>Security Measures</h3>
+      <p>The Operator implements the following security controls to protect your data:</p>
+      <ul class="doc-list">
+        <li>Access control via allowlists (allowFrom) — only authorized User IDs may interact with the Bot</li>
+        <li>Gateway authentication tokens and HMAC secrets are stored securely and never exposed in logs</li>
+        <li>Sensitive configuration values are automatically redacted in any diagnostic outputs</li>
+        <li>SSRF (Server-Side Request Forgery) guards prevent the Bot from accessing private network resources</li>
+        <li>Sandbox mode may be enabled to restrict the Bot's access to the host file system</li>
+      </ul>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 7</div>
+      <h3>User Rights</h3>
+      <p>Depending on your jurisdiction, you may have the following rights regarding your personal data:</p>
+      <div class="rights-grid">
+        <div class="right-card">
+          <div class="right-card-title">✦ Right to Access</div>
+          <div class="right-card-desc">Request a copy of data the Bot has stored about your interactions.</div>
+        </div>
+        <div class="right-card">
+          <div class="right-card-title">✦ Right to Deletion</div>
+          <div class="right-card-desc">Request that your conversation history and session data be deleted.</div>
+        </div>
+        <div class="right-card">
+          <div class="right-card-title">✦ Right to Restriction</div>
+          <div class="right-card-desc">Request that the Bot be restricted from processing your messages.</div>
+        </div>
+      </div>
+      <p style="margin-top:12px;">To exercise any of these rights, please contact the Operator (server administrator) directly via Discord.</p>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 8</div>
+      <h3>Children's Privacy</h3>
+      <p>The Bot is not intended for use by individuals under the age of 13. The Operator does not knowingly collect data from children. If you believe a child under 13 has interacted with the Bot, please contact the Operator to have the data removed.</p>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 9</div>
+      <h3>Changes to This Policy</h3>
+      <p>This Privacy Policy may be updated from time to time. The Operator will post updates in the relevant Discord server. Continued use of the Bot after any changes constitutes your acceptance of the updated policy.</p>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 10</div>
+      <h3>Contact</h3>
+      <p>For any questions, concerns, or requests related to this Privacy Policy, please contact the server administrator or Bot Operator directly through Discord.</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-note">
+      By using this Bot, you acknowledge that you have read, understood, and agreed to this Privacy Policy.
+      <div class="footer-brand">🕊️ Managed by Aide (ไอน์) &nbsp;•&nbsp; Powered by OpenClaw Gateway</div>
+    </div>
+
+  </main>
+</body>
+</html>

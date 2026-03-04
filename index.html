@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — AI Bot Agent</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Link to the provided style.css -->
+    <link rel="stylesheet" href="CSS/style.css">
+    
+    <style>
+        /* Custom layout for index cards */
+        .link-card {
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            padding: 24px;
+            cursor: pointer;
+            border: 1px solid transparent;
+        }
+        .link-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--hover-shadow);
+            border-color: var(--mint-light);
+        }
+        .card-icon {
+            font-size: 2.2rem;
+            margin-bottom: 16px;
+        }
+        .footer-note {
+            background: var(--bg-card);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+            padding: 18px 22px;
+            text-align: center;
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            font-style: italic;
+            line-height: 1.6;
+            margin-top: 24px;
+        }
+        .footer-brand {
+            margin-top: 8px;
+            font-size: 0.75rem;
+            color: var(--mint-green);
+            font-weight: 600;
+            font-style: normal;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo-area">
+            <div class="title-wrap">
+                <span class="logo-emoji">🤖</span>
+                <h1>AI Bot Agent Hub</h1>
+            </div>
+            <span class="tagline">Powered by OpenClaw Gateway</span>
+        </div>
+        <div class="header-info">
+            <span>For use within Discord servers</span>
+            <span class="auto-refresh">🟢 System Online</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- System Stats (mocked to match the CSS) -->
+        <section>
+            <h2>System Overview</h2>
+            <div class="card-style">
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <div class="stat-header">
+                            <span class="stat-label">CPU</span>
+                            <span class="stat-meta">Intel Xeon</span>
+                        </div>
+                        <div class="stat-value">14%</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill cpu-fill" style="width: 14%"></div>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-header">
+                            <span class="stat-label">RAM</span>
+                            <span class="stat-meta">1.5GB / 4GB</span>
+                        </div>
+                        <div class="stat-value">37%</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill ram-fill" style="width: 37%"></div>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-header">
+                            <span class="stat-label">Uptime</span>
+                        </div>
+                        <div class="uptime">99.9%</div>
+                        <span class="stat-meta" style="margin-top: 4px;">Last restart: 15d ago</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Legal Documents Links (The Subpages) -->
+        <section>
+            <h2>Documentation & Policy</h2>
+            <div class="grid-layout">
+                <!-- Link to Privacy Policy -->
+                <a href="privacy_policy.html" class="card-style link-card">
+                    <div class="card-icon">🔒</div>
+                    <h3 class="item-title">Privacy Policy</h3>
+                    <p class="item-desc" style="margin-top: 8px;">
+                        Learn how we collect, store, and protect user data when you interact with the AI Bot Agent.
+                    </p>
+                </a>
+                
+                <!-- Link to Terms of Service -->
+                <a href="terms_of_service.html" class="card-style link-card">
+                    <div class="card-icon">📋</div>
+                    <h3 class="item-title">Terms of Service</h3>
+                    <p class="item-desc" style="margin-top: 8px;">
+                        Read the rules, acceptable use guidelines, and terms for accessing the AI Bot Agent services.
+                    </p>
+                </a>
+            </div>
+        </section>
+        
+        <!-- Active Agents (mocked to match the CSS) -->
+        <section>
+            <h2>Active Agents</h2>
+            <div class="card-style" style="padding: 16px;">
+                <div class="agent-grid">
+                    <div class="agent-card" style="border: 1px solid #f0f0f0;">
+                        <img src="https://ui-avatars.com/api/?name=Chat&background=C8E6C9&color=276948" alt="Avatar" class="agent-avatar">
+                        <div class="agent-details">
+                            <span class="agent-name">Primary Responder</span>
+                            <span class="agent-status"><span class="dot"></span> Online</span>
+                        </div>
+                    </div>
+                    <div class="agent-card" style="border: 1px solid #f0f0f0;">
+                        <img src="https://ui-avatars.com/api/?name=Mod&background=FFD1BA&color=7a4830" alt="Avatar" class="agent-avatar">
+                        <div class="agent-details">
+                            <span class="agent-name">Auto Moderation</span>
+                            <span class="agent-status"><span class="dot"></span> Online</span>
+                        </div>
+                    </div>
+                    <div class="agent-card" style="border: 1px solid #f0f0f0;">
+                        <img src="https://ui-avatars.com/api/?name=Log&background=E2C6FF&color=5c4a8a" alt="Avatar" class="agent-avatar">
+                        <div class="agent-details">
+                            <span class="agent-name">Activity Logger</span>
+                            <span class="agent-status"><span class="dot" style="background-color: #E2C6FF;"></span> Standby</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <div class="footer-note">
+            Dashboard interface for managing your AI Bot Agent deployment.
+            <div class="footer-brand">🕊️ Managed by Aide (ไอน์) &nbsp;•&nbsp; Powered by OpenClaw Gateway</div>
+        </div>
+
+    </main>
+</body>
+</html>

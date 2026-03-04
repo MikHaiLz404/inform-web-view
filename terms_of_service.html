@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — AI Bot Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ── Paste your style.css here or link it ── */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --bg-main: #F4F5F0;
+      --bg-card: #FFFFFF;
+      --text-primary: #333333;
+      --text-secondary: #777777;
+      --mint-green: #A7D7C5;
+      --mint-light: #C8E6C9;
+      --peach: #FFD1BA;
+      --baby-blue: #BDE0FE;
+      --lavender: #E2C6FF;
+      --trend-up: #ED7D63;
+      --trend-down: #4EA385;
+      --border-radius: 16px;
+      --shadow-soft: 0 4px 12px rgba(0,0,0,0.03);
+      --hover-shadow: 0 8px 16px rgba(0,0,0,0.06);
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      min-height: 100vh;
+      padding: 12px;
+      line-height: 1.4;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--bg-card);
+      padding: 10px 16px;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 16px;
+    }
+    .logo-area { display: flex; flex-direction: column; }
+    .title-wrap { display: flex; align-items: center; gap: 8px; }
+    .logo-emoji { font-size: 1.5rem; color: var(--mint-green); }
+    header h1 { font-size: 1.25rem; font-weight: 700; }
+    .tagline { font-size: 0.85rem; color: var(--text-secondary); font-style: italic; margin-top: 2px; }
+    .header-info { color: var(--text-secondary); font-size: 0.85rem; display: flex; flex-direction: column; align-items: flex-end; }
+    .auto-refresh { color: var(--mint-green); font-size: 0.75rem; font-weight: 600; }
+    main { max-width: 780px; margin: 0 auto; }
+    section { margin-bottom: 16px; }
+    h2 { font-size: 1.05rem; font-weight: 600; margin-bottom: 8px; color: var(--text-primary); }
+
+    /* ── Doc-specific styles ── */
+    .doc-hero {
+      background: var(--bg-card);
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-soft);
+      padding: 32px 28px 24px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .doc-hero-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+    .doc-hero h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+    .doc-hero-meta {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      display: flex;
+      gap: 16px;
+      margin-top: 4px;
+      flex-wrap: wrap;
+    }
+    .doc-hero-meta span {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background-color: var(--mint-light);
+      color: #276948;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+    .section-block {
+      background: var(--bg-card);
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-soft);
+      padding: 20px 22px;
+      margin-bottom: 12px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .section-block:hover {
+      transform: translateY(-1px);
+      box-shadow: var(--hover-shadow);
+    }
+    .section-num {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--mint-green);
+      margin-bottom: 4px;
+    }
+    .section-block h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text-primary);
+    }
+    .section-block p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      margin-bottom: 10px;
+    }
+    .section-block p:last-child { margin-bottom: 0; }
+    .doc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin: 8px 0;
+    }
+    .doc-list li {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.55;
+    }
+    .doc-list li::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      min-width: 7px;
+      border-radius: 50%;
+      background-color: var(--mint-green);
+      margin-top: 6px;
+    }
+    .note-box {
+      background: #f8fdf9;
+      border-left: 3px solid var(--mint-green);
+      border-radius: 0 10px 10px 0;
+      padding: 10px 14px;
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+      font-style: italic;
+      margin-top: 10px;
+    }
+    .warning-box {
+      background: #fff8f5;
+      border-left: 3px solid var(--peach);
+      border-radius: 0 10px 10px 0;
+      padding: 10px 14px;
+      font-size: 0.83rem;
+      color: #7a4830;
+      margin-top: 10px;
+    }
+    .uppercase-block {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.6;
+      letter-spacing: 0.01em;
+    }
+    .footer-note {
+      background: var(--bg-card);
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-soft);
+      padding: 18px 22px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      font-style: italic;
+      line-height: 1.6;
+      margin-top: 4px;
+    }
+    .footer-brand {
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: var(--mint-green);
+      font-weight: 600;
+      font-style: normal;
+    }
+    .status-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background-color: var(--mint-green);
+      box-shadow: 0 0 4px rgba(167,215,197,0.6);
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo-area">
+      <div class="title-wrap">
+        <span class="logo-emoji">🤖</span>
+        <h1>AI Bot Agent</h1>
+      </div>
+      <span class="tagline">Powered by OpenClaw Gateway</span>
+    </div>
+    <div class="header-info">
+      <span>For use within Discord servers</span>
+      <span class="auto-refresh">📋 Terms of Service</span>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <div class="doc-hero">
+      <span class="doc-hero-label">Legal Document</span>
+      <h1>Terms of Service</h1>
+      <div class="doc-hero-meta">
+        <span>📅 Effective Date: March 4, 2026</span>
+        <span>🌐 Discord Server Usage</span>
+        <span><span class="status-dot"></span> &nbsp;<span class="pill-badge">Active</span></span>
+      </div>
+    </div>
+
+    <!-- Sections -->
+    <div class="section-block">
+      <div class="section-num">Section 1</div>
+      <h3>Acceptance of Terms</h3>
+      <p>By inviting, adding, or interacting with this AI Bot Agent ("the Bot") in any Discord server or direct message, you ("User") agree to be bound by these Terms of Service. If you do not agree, please remove the Bot from your server and discontinue use immediately.</p>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 2</div>
+      <h3>Description of Service</h3>
+      <p>The Bot is an AI-powered assistant ("Agent") that operates on the Discord platform. The Agent may be capable of:</p>
+      <ul class="doc-list">
+        <li>Responding to text-based messages and commands</li>
+        <li>Executing tasks such as web search, file reading, or code execution within a sandboxed environment</li>
+        <li>Maintaining session memory within a conversation context</li>
+        <li>Routing messages to one or more AI model providers (e.g., Anthropic Claude, OpenAI, Google Gemini)</li>
+      </ul>
+      <div class="note-box">ℹ️ The Bot is self-hosted and operated by the server owner ("Operator"). Anthropic, OpenAI, and other model providers are third parties and are not party to these Terms.</div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 3</div>
+      <h3>Eligibility</h3>
+      <p>You must be at least 13 years of age (or the minimum age required in your jurisdiction) to use this Bot. By using the Bot, you represent that you meet this requirement. Server administrators are responsible for ensuring compliance with Discord's own Terms of Service.</p>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 4</div>
+      <h3>Permitted Use</h3>
+      <p>You agree to use the Bot only for lawful purposes. The following activities are strictly prohibited:</p>
+      <ul class="doc-list">
+        <li>Attempting to extract, reverse-engineer, or abuse the Bot's underlying system prompts or configuration</li>
+        <li>Using the Bot to generate, distribute, or promote illegal, harmful, or offensive content</li>
+        <li>Attempting to bypass security controls, allowlists, or mention-based activation rules</li>
+        <li>Sending messages that impersonate other users or entities in order to manipulate the Agent</li>
+        <li>Using the Bot to perform unauthorized automated actions on external systems</li>
+        <li>Deliberately triggering the Bot in a way that causes excessive API usage or cost to the Operator</li>
+      </ul>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 5</div>
+      <h3>Bot Behavior &amp; Limitations</h3>
+      <p>The Agent's responses are generated by third-party AI models and may not always be accurate, complete, or appropriate. The Operator makes no warranty regarding:</p>
+      <ul class="doc-list">
+        <li>The accuracy or reliability of the Bot's responses</li>
+        <li>The Bot's continuous availability or uptime</li>
+        <li>The suitability of the Bot's output for any specific purpose</li>
+      </ul>
+      <p>The Agent is configured with group chat controls including <strong>requireMention</strong> (the Bot only responds when explicitly tagged) and <strong>stopPhrases</strong> (users may type a stop command to halt the Agent mid-task). These controls are in place for your safety and cost management.</p>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 6</div>
+      <h3>Intellectual Property</h3>
+      <p>All system-level configurations, workspace files, memory structures, and operational logic of this Bot are the property of the Operator. User-generated content submitted to the Bot remains the property of the respective User; however, by submitting content, you grant the Operator a limited license to process that content for the purpose of generating a response.</p>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 7</div>
+      <h3>Disclaimer of Warranties</h3>
+      <div class="warning-box uppercase-block">
+        THE BOT IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED. THE OPERATOR SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING FROM YOUR USE OF OR INABILITY TO USE THE BOT.
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 8</div>
+      <h3>Modifications to Terms</h3>
+      <p>The Operator reserves the right to update these Terms at any time. Continued use of the Bot after changes are posted constitutes your acceptance of the revised Terms. Material changes will be announced in the relevant Discord server.</p>
+    </div>
+
+    <div class="section-block">
+      <div class="section-num">Section 9</div>
+      <h3>Termination</h3>
+      <p>The Operator reserves the right to restrict, suspend, or terminate Bot access for any User or server at any time, for any reason, including but not limited to violation of these Terms.</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-note">
+      By using this Bot, you acknowledge that you have read, understood, and agreed to these Terms of Service.
+      <div class="footer-brand">🕊️ Managed by Aide (ไอน์) &nbsp;•&nbsp; Powered by OpenClaw Gateway</div>
+    </div>
+
+  </main>
+</body>
+</html>
